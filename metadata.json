@@ -1,0 +1,6 @@
+{
+  "name": "Orange Call",
+  "description": "Vibrant Zoiper-style Orange Calling App with dynamic user accounts, admin balance manager, and real-time VoIP simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
